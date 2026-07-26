@@ -1,0 +1,15 @@
+{
+	"name": "azsnehildf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "7476effe-c117-4ef4-8499-859343f431ad",
+		"tenantId": "fa59718f-dc31-402f-9380-7420c06bcbcc"
+	}
+}
